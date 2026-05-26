@@ -1,0 +1,9 @@
+Django==5.2
+djangorestframework
+djangorestframework-simplejwt
+psycopg2-binary
+django-cors-headers
+drf-spectacular
+python-decouple
+reportlab
+pandas
